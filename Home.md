@@ -1,7 +1,7 @@
 * [1.4](https://github.com/YuraBD/TD_game/wiki#14)  
 * [1.10](https://github.com/YuraBD/TD_game/wiki#110)  
 * [1.13](https://github.com/YuraBD/TD_game/wiki#113)  
-* [1.15](#1.15)  
+* [1.15](https://github.com/YuraBD/TD_game/wiki#115)  
 ## 1.4
 Визначити та описати проблему, вирішенню якої буде присвячено групове домашнє завдання.  
 TD game  
